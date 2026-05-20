@@ -1,0 +1,134 @@
+# Qt 项目构建文件
+*.o
+*.obj
+*.cpp.o
+*.exe
+*.out
+*.app
+
+# Qt 编译输出
+*.moc
+moc_*.cpp
+*.o
+*.obj
+*.cpp.o
+*.exe
+*.out
+*.app
+
+# qmake 生成的 Makefile 文件
+Makefile*
+*.pro.user*
+*.pro.shared*
+*.qbs.user*
+*.qbs.shared*
+
+# Qt Creator 用户配置
+*.qtcreator.user*
+*.user
+*.user.*
+.qtcreator/
+*.autosave
+*.autosave.*
+
+# 编译输出目录
+build*/
+out/
+bin/
+lib/
+release/
+debug/
+*/debug/
+*/release/
+*-debug/
+*-release/
+.DS_Store
+
+# Qt 预编译头
+*.pch
+*.gch
+
+# Qt Designer UI 生成的头文件
+ui_*.h
+
+# Qt Linguist 翻译文件
+*.qm
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*~
+*.bak
+*.cache
+
+# CMake 构建文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.cmake
+*.cmake
+*.cmake.in
+*.cmake.in.in
+*/CMakeCache.txt
+*/CMakeFiles/
+*/cmake_install.cmake
+*/Makefile.cmake
+
+# Visual Studio 编译输出
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.opensdf
+*.sdf
+*.Cache
+.vs/
+
+# Windows 系统文件
+Thumbs.db
+*.lnk
+*.url
+
+# MacOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux 系统文件
+*~
+
+# Qt 帮助文件
+*.qch
+*.qhc
+
+# Qt 插件文件
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# 静态库文件
+*.lib
+*.a
+
+# 动态库文件
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# 测试覆盖率文件
+*.gcda
+*.gcno
+
+# 测试输出
+*.xml
+*.html
+*.css
+
+# 文档
+*.pdf
+*.ps
+*.eps
